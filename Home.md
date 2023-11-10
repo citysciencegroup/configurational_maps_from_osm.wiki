@@ -1,6 +1,8 @@
 # Mapas configuracionais a partir dos dados do Open Street Map
 Workflow e recomendações de ferramentas para preparar mapas viários a partir do OSM.
 
+![Fluxograma dos passos e ferramentas sugeridos para a preparação de mapas configuracionais a partir do Open Street Map](https://github.com/citysciencegroup/configurational_maps_from_osm/blob/main/Proposta%20de%20fluxograma%20final.png)
+
 ## Passos preliminares
 1. Instalar os modelos gráficos fornecidos neste repositório, conforme instruções disponíveis [[aqui|Como instalar modelos gráficos do QGIS]].
 2. Instalar o plugin "PST" para o QGIS. AS instruções e o link para os arquivos do plugin podem ser encontrados [[aqui|Como instalar o plugin PST para o QGIS]].
