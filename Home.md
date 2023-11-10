@@ -8,10 +8,10 @@ Workflow e recomendações de ferramentas para preparar mapas viários a partir 
 2. Instalar o plugin "PST" para o QGIS. AS instruções e o link para os arquivos do plugin podem ser encontrados [[aqui|Como instalar o plugin PST para o QGIS]].
 
 ## Passo 1: baixar vias do OSM
-Aplicar o modelo gráfico do QGIS "**OSM_01_Baixa_vias_OSM.model3**"
+Aplicar o modelo gráfico do QGIS "**OSM_01_Baixa_vias_OSM.model3**". Editar a caixa que define a query de busca para adaptar ao local para o qual se pretende baixar as vias.
 
 ## Passo 2: selecionar as vias do OSM pertinentes
-Aplicar o modelo gráfico do QGIS "**OSM_02_Seleciona_vias_de_interesse.model3**"
+Aplicar o modelo gráfico do QGIS "**OSM_02_Seleciona_vias_de_interesse.model3**". Checar se os resultados estão satisfatórios ou se há tipos de vias faltando ou sobrando.
 
 ## Passo 3: complementar manualmente as vias
 Se o resultado dos passos anteriores mostrar que há vias desconectadas que não deveriam estar assim, é necessário criar uma nova camada independente com as linhas que as reconectarão aos restante do sistema viário. O modelo gráfico 3 faz essa união das camadas.
