@@ -8,13 +8,21 @@ Workflow e recomendações de ferramentas para preparar mapas viários a partir 
 2. Instalar o plugin "PST" para o QGIS. AS instruções e o link para os arquivos do plugin podem ser encontrados [[aqui|Como instalar o plugin PST para o QGIS]].
 
 ## Passo 1: baixar vias do OSM
-Aplicar o modelo gráfico do QGIS "**OSM_01_Baixa_vias_OSM.model3**". Editar a caixa que define a query de busca para adaptar ao local para o qual se pretende baixar as vias.
+Aplicar o modelo gráfico do QGIS "**OSM_01_Baixa_vias_OSM.model3**". Modificações a serem feitas caso a caso:
+* Editar a caixa que define a query de busca para adaptar ao local para o qual se pretende baixar as vias.
+* Editar a caixa "Reprojetar camada" para selecionar o sistema de coordenadas adequado à cidade que está sendo baixada. 
+
+**Atenção**: O resultado deste passo precisa ser salvo no formato Geopackage, para evitar erros com o tamanho de alguns conteúdos da coluna "other_tags". Para isso, quando for rodar o modelo, selecione "Salvar no Geopackage" nas opções que aparecem ao se clicar no botão à direita do nome do arquivo de saída. Selecionar uma Geopackage existente ou dê um nome para uma Geopackage a ser criada, e depois indique o nome que essa camada deve ter na Geopackage.
 
 ## Passo 2: selecionar as vias do OSM pertinentes
 Aplicar o modelo gráfico do QGIS "**OSM_02_Seleciona_vias_de_interesse.model3**". Checar se os resultados estão satisfatórios ou se há tipos de vias faltando ou sobrando.
 
+**Atenção**: O arquivo usado como input deve ser aquele armazenado na Geopackage no passo anterior.
+
 ## Passo 3: complementar manualmente as vias
 Se o resultado dos passos anteriores mostrar que há vias desconectadas que não deveriam estar assim, é necessário criar uma nova camada independente com as linhas que as reconectarão aos restante do sistema viário. O modelo gráfico 3 faz essa união das camadas.
+
+**Portanto, só é necessário rodar esse modelo se houve uma camada extra, construída manualmente, com as conexões que faltam no mapa OSM resultante do Modelo 02.**
 
 Aplicar o modelo gráfico do QGIS "**OSM_03_Complementa_vias_manualmente.model3**" (se necessário).
 
@@ -23,6 +31,14 @@ Aplicar o modelo gráfico do QGIS "**OSM_04_Limpeza_preliminar.model3**"
 
 ## Passo 5: preparação do mapa de segmentos
 Aplicar a ferramenta Vector > PST > **Create Segment Map**.
+
+![Passo 05a - Input tables](https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/1a8c7e0a-7310-4c7a-a459-6e9e43817552)
+
+![Passo 05b - Trimming](https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/07f46112-a42b-47f3-87d5-4fef3a0551f1)
+
+![Passo 05c - Column Copy](https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/f1306055-bd83-4e6c-a5b3-f7b04b4cc450)
+
+![Passo 05d - Ready](https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/438dee1f-c30c-45b5-b19c-93bdc3aba77f)
 
 ## Passo 6: corrigir linhas e ilhas isoladas
 * **Opção 1**: manualmente usando a ferramenta "**Verify layer**" do plugin Space Syntax Toolkit. Nesse caso, a exclusão das linhas deve ser feita manualmente colocando a camada no modo de edição, selecionando as linhas e apertando "Delete". É possível clicar em cada erro apresentado na lista de erros encontrados pela ferramenta para selecionar e visualizar a linha automaticamente.
