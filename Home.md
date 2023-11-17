@@ -12,7 +12,7 @@ Aplicar o modelo gráfico do QGIS "**OSM_01_Baixa_vias_OSM.model3**". Modificaç
 * Editar a caixa que define a query de busca para adaptar ao local para o qual se pretende baixar as vias.
 * Editar a caixa "Reprojetar camada" para selecionar o sistema de coordenadas adequado à cidade que está sendo baixada. 
 
-**Atenção**: O resultado deste passo precisa ser salvo no formato Geopackage, para evitar erros com o tamanho de alguns conteúdos da coluna "other_tags". Para isso, quando for rodar o modelo, selecione "Salvar no Geopackage" nas opções que aparecem ao se clicar no botão à direita do nome do arquivo de saída. Selecionar uma Geopackage existente ou dê um nome para uma Geopackage a ser criada, e depois indique o nome que essa camada deve ter na Geopackage.
+**Atenção**: O resultado deste passo precisa ser salvo no formato Geopackage, para evitar erros com o tamanho de alguns conteúdos da coluna "other_tags". Para isso, quando for rodar o modelo, selecione "Salvar no Geopackage" nas opções que aparecem ao se clicar no botão à direita do nome do arquivo de saída. Selecionar uma Geopackage existente ou dar um nome para uma Geopackage a ser criada, e depois indicar o nome que essa camada deve ter na Geopackage.
 
 ## Passo 2: selecionar as vias do OSM pertinentes
 Aplicar o modelo gráfico do QGIS "**OSM_02_Seleciona_vias_de_interesse.model3**". Checar se os resultados estão satisfatórios ou se há tipos de vias faltando ou sobrando.
