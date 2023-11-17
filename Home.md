@@ -9,8 +9,8 @@ Workflow e recomendações de ferramentas para preparar mapas viários a partir 
 
 ## Passo 1: baixar vias do OSM
 Aplicar o modelo gráfico do QGIS "**OSM_01_Baixa_vias_OSM.model3**". Modificações a serem feitas caso a caso:
-* Editar a caixa que define a query de busca para adaptar ao local para o qual se pretende baixar as vias.
-* Editar a caixa "Reprojetar camada" para selecionar o sistema de coordenadas adequado à cidade que está sendo baixada. 
+* Editar a caixa que define a query de busca para adaptar ao local para o qual se pretende baixar as vias. O formato "Nome da cidade, sigla do estado" (sem as aspas) costuma funcionar bem.
+* Editar a caixa "Reprojetar camada" para selecionar o sistema de coordenadas adequado à cidade que está sendo baixada. O sistema deve ser projetado (como por exemplo o UTM), e não geográfico (como por exemplo aqueles baseados em latitude e longitude.)
 
 **Atenção**: O resultado deste passo precisa ser salvo no formato Geopackage, para evitar erros com o tamanho de alguns conteúdos da coluna "other_tags". Para isso, quando for rodar o modelo, selecione "Salvar no Geopackage" nas opções que aparecem ao se clicar no botão à direita do nome do arquivo de saída. Selecionar uma Geopackage existente ou dar um nome para uma Geopackage a ser criada, e depois indicar o nome que essa camada deve ter na Geopackage.
 
