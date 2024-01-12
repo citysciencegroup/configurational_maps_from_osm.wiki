@@ -43,7 +43,7 @@ Aplicar a ferramenta Vector > PST > **Create Segment Map**.
 
 ## Passo 6: corrigir linhas e ilhas isoladas
 * **Opção 1**: manualmente usando a ferramenta "**Verify layer**" do plugin Space Syntax Toolkit. Nesse caso, a exclusão das linhas deve ser feita manualmente colocando a camada no modo de edição, selecionando as linhas e apertando "Delete". É possível clicar em cada erro apresentado na lista de erros encontrados pela ferramenta para selecionar e visualizar a linha automaticamente.
-* **Opção 2**: automaticamente usando a ferramenta "Prepare Network" do plugin sDNA com a opção "REPAIR" (em vez de "DETECT") ativada. Caso a opção seja por esse caminho, é importante verificar o resultado final para checar se a ferramenta não está excluindo linhas que não deveriam ser excluídas.
+* **Opção 2**: automaticamente usando a ferramenta "Prepare Network" do plugin sDNA com a opção "REPAIR" (em vez de "DETECT") ativada. Caso a opção seja por esse caminho, é importante verificar o resultado final para checar se a ferramenta não está excluindo linhas que não deveriam ser excluídas.Além disso, um procedimento adicional será necessário para a camada ser utilizada no PST: aplicar a ferramenta “Multipart to singleparts” do QGIS. Isso resolve um problema introduzido pelo sDNA, que parece modificar a geometria da camada de segmentos.
 
 ## Passo 7: Cálculo das medidas sintáticas
 * Calcular Integração: Vector > PST > Angular Integration: ver [[Configurações Análises de Integração Angulares com PST]]
