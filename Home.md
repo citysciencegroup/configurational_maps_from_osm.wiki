@@ -48,3 +48,5 @@ Aplicar a ferramenta Vector > PST > **Create Segment Map**.
 ## Passo 7: Cálculo das medidas sintáticas
 * Calcular Integração: Vector > PST > Angular Integration: ver [[Configurações Análises de Integração Angulares com PST]]
 * Calcular Escolha: Vector > PST > Angular Betweenness [[Configurações Análises de Escolha Angulares com PST]]
+
+Para uma lista dos nomes das colunas criadas, veja [[Nomes das colunas criadas pelo PST]].
