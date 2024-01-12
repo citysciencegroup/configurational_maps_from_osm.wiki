@@ -46,5 +46,5 @@ Aplicar a ferramenta Vector > PST > **Create Segment Map**.
 * **Opção 2**: automaticamente usando a ferramenta "Prepare Network" do plugin sDNA com a opção "REPAIR" (em vez de "DETECT") ativada. Caso a opção seja por esse caminho, é importante verificar o resultado final para checar se a ferramenta não está excluindo linhas que não deveriam ser excluídas.
 
 ## Passo 7: Cálculo das medidas sintáticas
-* Calcular Integração: Vector > PST > Angular Integration: ver [[Configurações Análises Angulares com PST]]
-* Calcular Escolha: Vector > PST > Angular Betweenness
+* Calcular Integração: Vector > PST > Angular Integration: ver [[Configurações Análises de Integração Angulares com PST]]
+* Calcular Escolha: Vector > PST > Angular Betweenness [[Configurações Análises de Escolha Angulares com PST]]
