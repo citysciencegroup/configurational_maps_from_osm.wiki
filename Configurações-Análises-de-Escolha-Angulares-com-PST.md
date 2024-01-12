@@ -6,7 +6,7 @@ Vetor > PST > Angular Betweenness
 <img width="317" alt="qgis-ltr-bin_SJUN5JRLig" src="https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/98e9bff1-09b2-4afb-bbb6-a92c085a3132">
 
 ### 2
-<img width="321" alt="qgis-ltr-bin_WzfnoY81Ym" src="https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/969068c0-48e9-4e05-8359-5fec9a1fbf07">
+<img width="321" alt="qgis-ltr-bin_ZYsHwgN6dg" src="https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/f8ad088f-999e-4113-b618-7c9d71c35e35">
 
 ### 3
 <img width="321" alt="qgis-ltr-bin_1nS7SS2hBp" src="https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/a180e10e-46f2-44e3-b642-b6a42c6432d0">
@@ -26,7 +26,7 @@ Vetor > PST > Angular Betweenness
 <img width="317" alt="qgis-ltr-bin_SJUN5JRLig" src="https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/98e9bff1-09b2-4afb-bbb6-a92c085a3132">
 
 ### 2
-<img width="321" alt="qgis-ltr-bin_WzfnoY81Ym" src="https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/969068c0-48e9-4e05-8359-5fec9a1fbf07">
+<img width="321" alt="qgis-ltr-bin_ZYsHwgN6dg" src="https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/f8ad088f-999e-4113-b618-7c9d71c35e35">
 
 ### 3
 <img width="321" alt="qgis-ltr-bin_RUAt6p2FEM" src="https://github.com/citysciencegroup/configurational_maps_from_osm/assets/148641202/e6903fdb-c851-4c75-8e74-42f9c5f047f4">
